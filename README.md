@@ -40,67 +40,24 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global AI red teaming and adversarial AI security market is estimated at **$1.2B–$2.5B** in 2026–2027 and is projected to grow rapidly as enterprise GenAI and agentic deployments scale. The market is **moderately fragmented**, featuring a mix of major cybersecurity incumbents acquiring specialized startups (e.g., Palo Alto Networks/Protect AI, Cisco/Robust Intelligence, Check Point/Lakera, F5/CalypsoAI) alongside agile independent vendors and developer-first open-source ecosystems.
+
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palo Alto Networks AI Red Teaming (Prisma AIRS)](https://paloaltonetworks.com)**  
-
-  Automated enterprise AI red-teaming solution continuously simulating adversarial attacks across models, RAG pipelines, and agents to uncover prompt injections, data leaks, and policy bypasses.
-
-
-
-- **[Lakera (Lakera Red)](https://lakera.ai)**  
-
-  Continuous AI red-teaming and vulnerability assessment suite utilizing real-world threat intelligence to stress-test LLM applications against evolving jailbreaks and prompt attacks.
-
-
-
-- **[HiddenLayer](https://hiddenlayer.com)**  
-
-  Adversarial AI security and red-teaming platform providing automated penetration testing, model extraction simulation, and machine learning detection and response (MLDR).
-
-
-
-- **[Protect AI (Recon)](https://protectai.com)**  
-
-  Automated AI red-teaming product designed to probe generative AI applications and endpoints for OWASP LLM Top 10 vulnerabilities, hallucinations, and data exposure.
-
-
-
-- **[Robust Intelligence (Cisco AI Validation)](https://robustintelligence.com)**  
-
-  Algorithmic AI red-teaming and validation engine running hundreds of automated adversarial tests across models and agents prior to production promotion.
-
-
-
-- **[Mindgard](https://mindgard.ai)**  
-
-  Continuous attack-led AI security platform executing automated black-box and gray-box red-teaming campaigns across LLMs, multimodal models, and agentic workflows.
-
-
-
-- **[Promptfoo Enterprise](https://promptfoo.dev)**  
-
-  Enterprise AI red-teaming and continuous security testing platform generating dynamic, domain-specific adversarial attacks mapped to OWASP LLM Top 10, NIST AI RMF, and MITRE ATLAS.
-
-
-
-- **[CalypsoAI](https://calypsoai.com)**  
-
-  Enterprise AI security and governance platform pairing continuous automated adversarial red-teaming campaigns with real-time inference guardrails.
-
-
-
-- **[SplxAI (Probe)](https://splx.ai)**  
-
-  Automated offensive AI security and red-teaming platform tailored for conversational AI agents, voice bots, and enterprise copilots to detect business-logic and safety flaws.
-
-
-
-- **[Virtue AI (VirtueRed)](https://virtueai.com)**  
-
-  Enterprise AI safety and red-teaming suite delivering automated adversarial stress-testing, multi-turn jailbreak discovery, and regulatory compliance verification.
+| Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Robust Intelligence (Cisco AI Validation)](https://robustintelligence.com)** | Algorithmic AI red-teaming and validation engine running hundreds of automated adversarial tests across models and agents prior to production promotion. | Enterprise annual contracts (est. $25k+/yr) | Guided enterprise PoC / 14-day evaluation | ~$54B+ annual rev (Cisco) |
+| **[Palo Alto Networks AI Red Teaming (Prisma AIRS)](https://paloaltonetworks.com)** | Automated enterprise AI red-teaming solution continuously simulating adversarial attacks across models, RAG pipelines, and agents to uncover prompt injections, data leaks, and policy bypasses. | Enterprise annual contracts (est. $50k+/yr) | Guided enterprise PoC / 30-day evaluation | ~$8.5B+ annual rev (PANW) |
+| **[Protect AI (Recon)](https://protectai.com)** | Automated AI red-teaming product designed to probe generative AI applications and endpoints for OWASP LLM Top 10 vulnerabilities, hallucinations, and data exposure. | Enterprise annual contracts (est. $20k+/yr) | Guided enterprise PoC / free OSS tools | $700M acquisition (PANW) |
+| **[Lakera (Lakera Red)](https://lakera.ai)** | Continuous AI red-teaming and vulnerability assessment suite utilizing real-world threat intelligence to stress-test LLM applications against evolving jailbreaks and prompt attacks. | $0/mo (Community); Enterprise from ~$1,000+/mo | Up to 10,000 requests/mo (Lakera Guard Community) | $300M acquisition (Check Point) |
+| **[HiddenLayer](https://hiddenlayer.com)** | Adversarial AI security and red-teaming platform providing automated penetration testing, model extraction simulation, and machine learning detection and response (MLDR). | Enterprise annual contracts (est. $30k+/yr) | Guided enterprise PoC / 14-day evaluation | $200M+ valuation ($156M raised) |
+| **[CalypsoAI](https://calypsoai.com)** | Enterprise AI security and governance platform pairing continuous automated adversarial red-teaming campaigns with real-time inference guardrails. | Enterprise annual contracts (est. $25k+/yr) | Guided enterprise PoC / 14-day evaluation | $180M acquisition (F5) |
+| **[Virtue AI (VirtueRed)](https://virtueai.com)** | Enterprise AI safety and red-teaming suite delivering automated adversarial stress-testing, multi-turn jailbreak discovery, and regulatory compliance verification. | Enterprise annual contracts (est. $20k+/yr) | Guided enterprise PoC / 14-day evaluation | $100M–$250M est. valuation ($30M raised) |
+| **[Promptfoo Enterprise](https://promptfoo.dev)** | Enterprise AI red-teaming and continuous security testing platform generating dynamic, domain-specific adversarial attacks mapped to OWASP LLM Top 10, NIST AI RMF, and MITRE ATLAS. | $0/mo (OSS); Enterprise from ~$500+/mo | Up to 10,000 red-team probes/mo (OSS Community) | $50M+ est. valuation |
+| **[Mindgard](https://mindgard.ai)** | Continuous attack-led AI security platform executing automated black-box and gray-box red-teaming campaigns across LLMs, multimodal models, and agentic workflows. | Enterprise annual contracts (est. $15k+/yr) | Guided enterprise PoC / 14-day evaluation | $42M raised |
+| **[SplxAI (Probe)](https://splx.ai)** | Automated offensive AI security and red-teaming platform tailored for conversational AI agents, voice bots, and enterprise copilots to detect business-logic and safety flaws. | Enterprise annual contracts (est. $12k+/yr) | Guided enterprise PoC / 14-day evaluation | $9M raised |
 
 
 
