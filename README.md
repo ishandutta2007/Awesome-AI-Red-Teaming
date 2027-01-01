@@ -1,6 +1,18 @@
-# Awesome-AI-Red-Teaming
+<div align="center">
 
-## Top AI Red Teaming Ecosystem
+![Awesome AI Red Teaming — Automated LLM Jailbreak Fuzzing, Multi-Turn Adversarial Testing & Agentic Security](assets/banner.svg)
+
+<p>
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+</div>
+
+# 🛡️ Awesome AI Red Teaming
+
+## 🚀 Top AI Red Teaming, LLM Security & Adversarial ML Ecosystem
 
 
 
@@ -28,23 +40,21 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [🏢 SaaS/Hosted Platforms](#-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global AI red teaming and adversarial AI security market is estimated at **$1.2B–$2.5B** in 2026–2027 and is projected to grow rapidly as enterprise GenAI and agentic deployments scale. The market is **moderately fragmented**, featuring a mix of major cybersecurity incumbents acquiring specialized startups (e.g., Palo Alto Networks/Protect AI, Cisco/Robust Intelligence, Check Point/Lakera, F5/CalypsoAI) alongside agile independent vendors and developer-first open-source ecosystems.
 
-## SaaS/Hosted Platforms
+## 🏢 SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -61,127 +71,62 @@ The global AI red teaming and adversarial AI security market is estimated at **$
 
 
 
-## Open-Source GitHub Projects
+## 🔓 Open-Source GitHub Projects
 
-
-
-- **[NVIDIA garak](https://github.com)**  
-
-  Industry-standard open-source LLM vulnerability scanner and red-teaming framework featuring dozens of modular probe families for prompt injection, jailbreaks, data leakage, and hallucination.
-
-
-
-- **[Microsoft PyRIT](https://github.com)**  
-
-  Python Risk Identification Tool for generative AI enabling red teamers to orchestrate automated multi-turn adversarial conversations, attack converters, and LLM-as-a-judge scoring.
-
-
-
-- **[Promptfoo (Open-Source CLI)](https://github.com)**  
-
+- **[Promptfoo (Open-Source CLI)](https://github.com/promptfoo/promptfoo)** [![GitHub stars](https://img.shields.io/github/stars/promptfoo/promptfoo?style=social&color=white)](https://github.com/promptfoo/promptfoo/stargazers)  
   Developer-friendly open-source CLI and CI/CD red-teaming tool that synthesizes tailored adversarial test suites for RAG pipelines, agents, and LLM APIs.
 
+- **[NVIDIA garak](https://github.com/NVIDIA/garak)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/garak?style=social&color=white)](https://github.com/NVIDIA/garak/stargazers)  
+  Industry-standard open-source LLM vulnerability scanner and red-teaming framework featuring dozens of modular probe families for prompt injection, jailbreaks, data leakage, and hallucination.
 
-
-- **[DeepTeam (Confident AI)](https://github.com)**  
-
-  Open-source LLM red-teaming framework simulating 40+ vulnerability classes and multi-turn adversarial attack methods (crescendo, tree-of-attacks, encoding) in Python.
-
-
-
-- **[CyberArk FuzzyAI](https://github.com)**  
-
-  Automated open-source LLM fuzzer implementing diverse jailbreak techniques, persuasive mutations, and encoding bypasses to systematically evaluate model guardrail resilience.
-
-
-
-- **[Meta Purple Llama (CyberSecEval)](https://github.com)**  
-
-  Open-source security benchmark and evaluation suite measuring LLM susceptibility to prompt injection, cyberattack assistance, and insecure code generation.
-
-
-
-- **[Agentic Security](https://github.com)**  
-
-  Open-source agentic LLM vulnerability scanner and fuzzing harness built to stress-test endpoints, multi-agent systems, and MCP servers against tool misuse and exfiltration.
-
-
-
-- **[Giskard](https://github.com)**  
-
-  Open-source automated vulnerability scanner and testing library detecting prompt injection, sensitive information disclosure, stereotypes, and hallucinations in ML/LLM apps.
-
-
-
-- **[Promptmap2](https://github.com)**  
-
-  Open-source automated red-teaming tool that analyzes a target LLM application's rules and runs targeted adversarial prompts to extract system prompts and bypass restrictions.
-
-
-
-- **[Microsoft Counterfit](https://github.com)**  
-
-  Open-source command-line automation tool bringing classic security penetration-testing workflows to assess AI/ML models against adversarial evasion and extraction attacks.
-
-
-
-- **[IBM Adversarial Robustness Toolbox (ART)](https://github.com)**  
-
-  Comprehensive open-source Python library for red-teaming ML models against evasion, poisoning, extraction, and inference attacks across tabular, vision, audio, and text modalities.
-
-
-
-- **[EasyJailbreak](https://github.com)**  
-
-  Modular open-source research and red-teaming framework unifying 11+ state-of-the-art automated jailbreak algorithms (GCG, PAIR, TAP, AutoDAN) for systematic LLM stress testing.
-
-
-
-- **[HarmBench](https://github.com)**  
-
-  Standardized open-source evaluation framework and red-teaming benchmark comparing automated jailbreak attacks and refusal robustness across open-weight and frontier LLMs.
-
-
-
-- **[Tencent AI-Infra-Guard](https://github.com)**  
-
+- **[Tencent AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard)** [![GitHub stars](https://img.shields.io/github/stars/Tencent/AI-Infra-Guard?style=social&color=white)](https://github.com/Tencent/AI-Infra-Guard/stargazers)  
   Full-stack open-source AI red-teaming and infrastructure scanner combining automated LLM jailbreak evaluation, MCP server security auditing, and deployment vulnerability checks.
 
+- **[IBM Adversarial Robustness Toolbox (ART)](https://github.com/Trusted-AI/adversarial-robustness-toolbox)** [![GitHub stars](https://img.shields.io/github/stars/Trusted-AI/adversarial-robustness-toolbox?style=social&color=white)](https://github.com/Trusted-AI/adversarial-robustness-toolbox/stargazers)  
+  Comprehensive open-source Python library for red-teaming ML models against evasion, poisoning, extraction, and inference attacks across tabular, vision, audio, and text modalities.
 
+- **[Giskard](https://github.com/Giskard-AI/giskard)** [![GitHub stars](https://img.shields.io/github/stars/Giskard-AI/giskard?style=social&color=white)](https://github.com/Giskard-AI/giskard/stargazers)  
+  Open-source automated vulnerability scanner and testing library detecting prompt injection, sensitive information disclosure, stereotypes, and hallucinations in ML/LLM apps.
 
-- **[Augustus](https://github.com)**  
+- **[Meta Purple Llama (CyberSecEval)](https://github.com/meta-llama/PurpleLlama)** [![GitHub stars](https://img.shields.io/github/stars/meta-llama/PurpleLlama?style=social&color=white)](https://github.com/meta-llama/PurpleLlama/stargazers)  
+  Open-source security benchmark and evaluation suite measuring LLM susceptibility to prompt injection, cyberattack assistance, and insecure code generation.
 
+- **[TextAttack](https://github.com/QData/TextAttack)** [![GitHub stars](https://img.shields.io/github/stars/QData/TextAttack?style=social&color=white)](https://github.com/QData/TextAttack/stargazers)  
+  Adversarial NLP attack framework for perturbation generation, data augmentation, and robustness benchmarking of text classifiers and language models.
+
+- **[DeepTeam (Confident AI)](https://github.com/confident-ai/deepteam)** [![GitHub stars](https://img.shields.io/github/stars/confident-ai/deepteam?style=social&color=white)](https://github.com/confident-ai/deepteam/stargazers)  
+  Open-source LLM red-teaming framework simulating 40+ vulnerability classes and multi-turn adversarial attack methods (crescendo, tree-of-attacks, encoding) in Python.
+
+- **[Agentic Security](https://github.com/msoedov/agentic_security)** [![GitHub stars](https://img.shields.io/github/stars/msoedov/agentic_security?style=social&color=white)](https://github.com/msoedov/agentic_security/stargazers)  
+  Open-source agentic LLM vulnerability scanner and fuzzing harness built to stress-test endpoints, multi-agent systems, and MCP servers against tool misuse and exfiltration.
+
+- **[CyberArk FuzzyAI](https://github.com/cyberark/FuzzyAI)** [![GitHub stars](https://img.shields.io/github/stars/cyberark/FuzzyAI?style=social&color=white)](https://github.com/cyberark/FuzzyAI/stargazers)  
+  Automated open-source LLM fuzzer implementing diverse jailbreak techniques, persuasive mutations, and encoding bypasses to systematically evaluate model guardrail resilience.
+
+- **[Promptmap2](https://github.com/utkusen/promptmap)** [![GitHub stars](https://img.shields.io/github/stars/utkusen/promptmap?style=social&color=white)](https://github.com/utkusen/promptmap/stargazers)  
+  Open-source automated red-teaming tool that analyzes a target LLM application's rules and runs targeted adversarial prompts to extract system prompts and bypass restrictions.
+
+- **[HarmBench](https://github.com/centerforaisafety/HarmBench)** [![GitHub stars](https://img.shields.io/github/stars/centerforaisafety/HarmBench?style=social&color=white)](https://github.com/centerforaisafety/HarmBench/stargazers)  
+  Standardized open-source evaluation framework and red-teaming benchmark comparing automated jailbreak attacks and refusal robustness across open-weight and frontier LLMs.
+
+- **[EasyJailbreak](https://github.com/EasyJailbreak/EasyJailbreak)** [![GitHub stars](https://img.shields.io/github/stars/EasyJailbreak/EasyJailbreak?style=social&color=white)](https://github.com/EasyJailbreak/EasyJailbreak/stargazers)  
+  Modular open-source research and red-teaming framework unifying 11+ state-of-the-art automated jailbreak algorithms (GCG, PAIR, TAP, AutoDAN) for systematic LLM stress testing.
+
+- **[Microsoft Counterfit](https://github.com/Azure/counterfit)** [![GitHub stars](https://img.shields.io/github/stars/Azure/counterfit?style=social&color=white)](https://github.com/Azure/counterfit/stargazers)  
+  Open-source command-line automation tool bringing classic security penetration-testing workflows to assess AI/ML models against adversarial evasion and extraction attacks.
+
+- **[Augustus](https://github.com/praetorian-inc/augustus)** [![GitHub stars](https://img.shields.io/github/stars/praetorian-inc/augustus?style=social&color=white)](https://github.com/praetorian-inc/augustus/stargazers)  
   Praetorian's high-speed Go-based open-source LLM vulnerability scanner implementing 210+ adversarial probes across 47 categories for prompt injection, jailbreaks, and data extraction.
 
+- **[MITRE ATLAS](https://github.com/mitre-atlas/atlas-data)** [![GitHub stars](https://img.shields.io/github/stars/mitre-atlas/atlas-data?style=social&color=white)](https://github.com/mitre-atlas/atlas-data/stargazers)  
+  Community knowledge base of Adversarial Threat Landscape for Artificial-Intelligence Systems tactics, techniques, and real-world AI red-teaming case studies.
 
+- **[Microsoft PyRIT](https://github.com/Azure/PyRIT)** [![GitHub stars](https://img.shields.io/github/stars/Azure/PyRIT?style=social&color=white)](https://github.com/Azure/PyRIT/stargazers)  
+  Python Risk Identification Tool for generative AI enabling red teamers to orchestrate automated multi-turn adversarial conversations, attack converters, and LLM-as-a-judge scoring.
 
-- **[Petri (Anthropic / Safety Alignment)](https://github.com)**  
+**💡 Frameworks for building custom systems**: Combine **NVIDIA garak** + **Promptfoo** (automated CI/CD probing) with **Microsoft PyRIT** or **DeepTeam** (multi-turn agentic red teaming), **CyberArk FuzzyAI** (jailbreak fuzzing), and **MITRE ATLAS** (threat modeling) for comprehensive open-source AI red teaming.
 
-  Open-source automated auditing agent framework that explores model behaviors across multi-turn interactions to uncover deception, sycophancy, and alignment edge cases.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[LLaMator](https://github.com)** for automated red-teaming, security benchmarking, and structured reporting of conversational AI endpoints.
-
-- **[HouYi](https://github.com)** for black-box prompt-injection exploitation and automated payload optimization against LLM-integrated applications.
-
-- **[PromptInject](https://github.com)** for reproducible, quantitative analysis of goal hijacking and prompt-leaking attacks on language models.
-
-- **[TextAttack](https://github.com)** for adversarial NLP attacks, perturbation generation, and robustness benchmarking of text classifiers and language models.
-
-- **[MITRE ATLAS](https://github.com)** for the community knowledge base of Adversarial Threat Landscape for Artificial-Intelligence Systems tactics and techniques.
-
-
-
-**Frameworks for building custom systems**: Combine **NVIDIA garak** + **Promptfoo** (automated CI/CD probing) with **Microsoft PyRIT** or **DeepTeam** (multi-turn agentic red teaming), **CyberArk FuzzyAI** (jailbreak fuzzing), and **MITRE ATLAS** (threat modeling) for comprehensive open-source AI red teaming.
-
-
-
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -199,7 +144,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -216,3 +161,13 @@ Star the repo if you find it useful!
 
 
 **Made for AI red teamers, AppSec engineers, offensive security researchers, and open-source builders.**
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-AI-Red-Teaming&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-AI-Red-Teaming&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome AI Red Teaming**! If this curated list helps your AI security, red-teaming, or AppSec workflows, please consider **starring ⭐, forking 🍴, and sharing** the repository with your team.
+
+[![Buy Me A Coffee / Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ff69b4?style=for-the-badge&logo=githubsponsors)](https://github.com/sponsors/ishandutta2007)
